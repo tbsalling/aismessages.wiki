@@ -1,6 +1,6 @@
 # Welcome to the aismessages wiki!
 
-## Intro
+## Introduction
 AISmessages is a simple Java jar utility to decode AIS messages in NMEA format to machine-readable form. I.e. it converts messages like these:
 
     !AIVDM,1,1,,A,18UG;P0012G?Uq4EdHa=c;7@051@,0*53
@@ -83,4 +83,7 @@ NMEA 0183, ITU 1371, ITU 1371.1, AIS, VDM, AIVDM, VDO, AIVDO, IMO.
 - AIS Online Decoder - [[http://www.aggsoft.com/ais-decoder.htm]]
 - AIS Parser SDK - [[http://www.aisparser.com/, https://github.com/bcl/aisparser/]]
 - AISTrack SDK - [[http://www.aistrack.com/page/products/aistrack-sdk/]]
+
+## Questions or comments ?
+Write to Thomas Borg Salling - tbsalling(a)tbsalling.dk.
   
