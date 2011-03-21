@@ -23,7 +23,7 @@ Take a look at the two files in src/main/java/dk/tbsalling/aismessages/demoapps/
 ## Sample usage code
 
 ## Releases
-1.00 Initial
+1.00 Initial (download from https://github.com/downloads/tbsalling/aismessages/aismessages-1.00.jar)
 
 ## Known bugs
 
