@@ -62,6 +62,9 @@ Credits go to Eric S. Raymond for producing valuable input to this work, in form
 ## Releases
 1.00 Initial (download from https://github.com/downloads/tbsalling/aismessages/aismessages-1.00.jar)
 
+## Download compiled binaries
+[[https://github.com/tbsalling/aismessages/archives/master]]
+
 ## Known bugs
 
 ## Remaining work
