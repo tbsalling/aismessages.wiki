@@ -69,12 +69,12 @@ Credits go to Eric S. Raymond for producing valuable input to this work, in form
 NMEA 0183, ITU 1371, ITU 1371.1, AIS, VDM, AIVDM, VDO, AIVDO, IMO.
 
 ## Other relevant sites
-- AIVDM/AIVDO protocol decoding post [[http://gpsd.berlios.de/AIVDM.html]]
-- GNU AIS (http://gnuais.sourceforge.net/)
-- Arundale AIS (http://web.arundale.co.uk/docs/ais/ais_decoder.html)
-- AIS Decoding (http://rl.se/ais_eng)
-- Jamsignal (http://jamsignal.blogspot.com/2009/05/free-ais-message-decoder.html)
-- AIS Online Decoder (http://www.aggsoft.com/ais-decoder.htm)
-- AIS Parser SDK (http://www.aisparser.com/, https://github.com/bcl/aisparser/)
-- AISTrack SDK (http://www.aistrack.com/page/products/aistrack-sdk/)
+- AIVDM/AIVDO protocol decoding post - [[http://gpsd.berlios.de/AIVDM.html]]
+- GNU AIS - [[http://gnuais.sourceforge.net/]]
+- Arundale AIS - [[http://web.arundale.co.uk/docs/ais/ais_decoder.html]]
+- AIS Decoding - [[http://rl.se/ais_eng]]
+- Jamsignal - [[http://jamsignal.blogspot.com/2009/05/free-ais-message-decoder.html]]
+- AIS Online Decoder - [[http://www.aggsoft.com/ais-decoder.htm]]
+- AIS Parser SDK - [[http://www.aisparser.com/, https://github.com/bcl/aisparser/]]
+- AISTrack SDK - [[http://www.aistrack.com/page/products/aistrack-sdk/]]
   
