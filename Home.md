@@ -31,29 +31,29 @@ AISmessages comes with three different classes to receive NMEA encapsulated AIS 
 
     public class SocketDemoApp implements DecodedAISMessageHandler {
         public void handleMessageReceived(DecodedAISMessage message) {
-                System.out.println("AIS: " + message);
+            System.out.println("AIS: " + message);
         }
 
         public void runDemo() {
-                try {
-                        NMEAMessageSocketClient nmeaMessageHandler = new NMEAMessageSocketClient("207.7.148.216", 9009, this);
-                        nmeaMessageHandler.run();
-                } catch (UnknownHostException e) {
-                        System.err.println("Unknown host: " + e.getMessage());
-                } catch (IOException e) {
-                        System.err.println("I/O error: " + e.getMessage());
-                }
+            try {
+                NMEAMessageSocketClient nmeaMessageHandler = new NMEAMessageSocketClient("207.7.148.216", 9009, this);
+                nmeaMessageHandler.run();
+            } catch (UnknownHostException e) {
+                System.err.println("Unknown host: " + e.getMessage());
+            } catch (IOException e) {
+                System.err.println("I/O error: " + e.getMessage());
+            }
         }
 
         public static void main(String[] args) {
-                SocketDemoApp demoApp = new SocketDemoApp();
-                demoApp.runDemo();
+            SocketDemoApp demoApp = new SocketDemoApp();
+            demoApp.runDemo();
         }
     }
 
 ## Credits
 
-Credits go to Eric S. Raymond <esr@thyrsus.com> for producing valuable input to this work, in form of his AIVDM/AIVDO protocol decoding post [[http://gpsd.berlios.de/AIVDM.html]].
+Credits go to Eric S. Raymond for producing valuable input to this work, in form of his AIVDM/AIVDO protocol decoding post [[http://gpsd.berlios.de/AIVDM.html]].
 
 ## Releases
 1.00 Initial (download from https://github.com/downloads/tbsalling/aismessages/aismessages-1.00.jar)
