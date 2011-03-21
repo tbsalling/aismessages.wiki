@@ -22,7 +22,13 @@ Take a look at the two files in src/main/java/dk/tbsalling/aismessages/demoapps/
 
 ## Sample usage code
 
-## Known bugs
-
 ## Releases
 1.00 Initial
+
+## Known bugs
+
+## Remaining work
+- Javadoc
+- JSON outputter
+
+
