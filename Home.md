@@ -18,7 +18,7 @@ into Java objects with easily accessible properties, like this one:
         ...
     }
 
-Take a look at the two files in [[src/main/java/dk/tbsalling/aismessages/demoapps/]] for two very simple demo applications. One of which can connect to a TCP/IP socket and receive and decode messages from there.
+Take a look at the two files in [[src/main/java/dk/tbsalling/aismessages/demoapps/]] for two very simple demo applications.
 
 ## Features
 AISmessages
@@ -31,7 +31,7 @@ AISmessages
 
 ## Sample usage code
 
-AISmessages comes with three different classes to receive NMEA encapsulated AIS messages; one of them - the NMEAMessageSocketClient - demonstrates the simplicity:
+AISmessages comes with three different classes to receive NMEA encapsulated AIS messages; one of them - the NMEAMessageSocketClient - demonstrates the simplicity by connecting to a TCP/IP socket and starting to receive and decode AIS messages:
 
     public class SocketDemoApp implements DecodedAISMessageHandler {
         public void handleMessageReceived(DecodedAISMessage message) {
@@ -57,10 +57,10 @@ AISmessages comes with three different classes to receive NMEA encapsulated AIS 
 
 ## Credits
 
-Credits go to Eric S. Raymond for producing valuable input to this work, in form of his AIVDM/AIVDO protocol decoding post [[http://gpsd.berlios.de/AIVDM.html]].
+Credits to Eric S. Raymond for producing valuable input to this work, in form of his AIVDM/AIVDO protocol decoding post [[http://gpsd.berlios.de/AIVDM.html]].
 
 ## Releases
-1.00 Initial (download from https://github.com/downloads/tbsalling/aismessages/aismessages-1.00.jar)
+1.00 Initial release - fully working.
 
 ## Download compiled binaries
 [[https://github.com/tbsalling/aismessages/archives/master]]
