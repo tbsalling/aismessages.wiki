@@ -1,6 +1,6 @@
-Welcome to the aismessages wiki!
+# Welcome to the aismessages wiki!
 
-Intro
+## Intro
 AISmessages is a simple Java jar utility to decode AIS messages in NMEA format to machine-readable form. I.e. it converts messages like these:
 
     !AIVDM,1,1,,A,18UG;P0012G?Uq4EdHa=c;7@051@,0*53
@@ -20,9 +20,9 @@ into Java objects with easily accessible properties, like this one:
 
 Take a look at the two files in src/main/java/dk/tbsalling/aismessages/demoapps/ for two very simple demo applications. One of which can connect to a TCP/IP socket and receive and decode messages from there.
 
-Sample usage code
+## Sample usage code
 
-Known bugs
+## Known bugs
 
-Releases
+## Releases
 1.00 Initial
