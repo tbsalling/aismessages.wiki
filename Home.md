@@ -22,6 +22,7 @@ Take a look at the two files in [[src/main/java/dk/tbsalling/aismessages/demoapp
 
 ## Features
 AISmessages
+
 - supports all 26 standard AIS message types
 - has no jar-dependencies beyond the JVM
 - is 100% pure Java
