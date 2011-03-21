@@ -18,7 +18,7 @@ into Java objects with easily accessible properties, like this one:
         ...
     }
 
-Take a look at the two files in src/main/java/dk/tbsalling/aismessages/demoapps/ for two very simple demo applications. One of which can connect to a TCP/IP socket and receive and decode messages from there.
+Take a look at the two files in [[src/main/java/dk/tbsalling/aismessages/demoapps/]] for two very simple demo applications. One of which can connect to a TCP/IP socket and receive and decode messages from there.
 
 AISmessages
 - supports all 26 standard AIS message types
