@@ -18,6 +18,11 @@ into Java objects with easily accessible properties, like this one:
         ...
     }
 
+## Live demo
+A live demo of AISmessages is available on http://ais.tbsalling.dk.
+
+This web site contains a RESTful webservice based on AISmessages - which you may call online from your own applications to convert encoded AIS messages into JSON objects!
+
 ## Features
 AISmessages
 
@@ -81,6 +86,9 @@ NMEA 0183, ITU 1371, ITU 1371.1, AIS, VDM, AIVDM, VDO, AIVDO, IMO.
 - AIS Online Decoder - [[http://www.aggsoft.com/ais-decoder.htm]]
 - AIS Parser SDK - [[http://www.aisparser.com/, https://github.com/bcl/aisparser/]]
 - AISTrack SDK - [[http://www.aistrack.com/page/products/aistrack-sdk/]]
+
+## Commercial license ?
+If you are looking for a commercial and royalty-free license then write to Thomas Borg Salling - tbsalling(a)tbsalling.dk.
 
 ## Questions or comments ?
 Write to Thomas Borg Salling - tbsalling(a)tbsalling.dk.
