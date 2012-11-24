@@ -21,7 +21,8 @@ into Java objects with easily accessible properties, like this one:
 ## Live demo
 A live demo of AISmessages is available on http://ais.tbsalling.dk.
 
-This web site contains a RESTful webservice based on AISmessages - which you may call online from your own applications to convert encoded AIS messages into JSON objects!
+An online RESTful webservice based on AISmessages is available on http://ais.tbsalling.dk/api.
+- This can be called online from your own applications to convert encoded AIS messages into JSON objects - and is free for non-commercial use.
 
 ## Features
 AISmessages
