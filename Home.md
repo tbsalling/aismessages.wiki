@@ -22,7 +22,7 @@ into Java objects with easily accessible properties, like this one:
 A live demo of AISmessages is available on http://ais.tbsalling.dk.
 
 An online RESTful webservice based on AISmessages is available on http://ais.tbsalling.dk/api.
-- This can be called online from your own applications to convert encoded AIS messages into JSON objects - and is free for non-commercial use.
+This can be called online from your own applications to convert encoded AIS messages into JSON objects - and is free for non-commercial use.
 
 ## Features
 AISmessages
