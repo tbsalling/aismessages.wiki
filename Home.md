@@ -18,6 +18,17 @@ into Java objects with easily accessible properties, like this one:
         ...
     }
 
+### Getting the binaries
+AISmessages is available in the Maven Central repository. Just add this dependency to your maven pom.xml file:
+
+       <dependency>
+          <groupId>dk.tbsalling</groupId>
+          <artifactId>aismessages</artifactId>
+          <version>1.08</version>
+       </dependency>
+
+or [visit Maven Central](http://search.maven.org/#artifactdetails%7Cdk.tbsalling%7Caismessages%7C1.08%7Cjar) for details on how to easily include AISmessages with other build tools.
+
 ## Live demo
 A live demo of AISmessages is available on http://ais.tbsalling.dk.
 
@@ -34,7 +45,6 @@ AISmessages
 - high performant (1700+ msgs pr. sec on just a MacBook)
 
 ## Sample usage code
-
 AISmessages comes with three different classes to receive NMEA encapsulated AIS messages; one of them - the NMEAMessageSocketClient - demonstrates the simplicity by connecting to a TCP/IP socket and starting to receive and decode AIS messages:
 
     public class SocketDemoApp implements DecodedAISMessageHandler {
@@ -60,20 +70,19 @@ AISmessages comes with three different classes to receive NMEA encapsulated AIS 
     }
 
 ## Credits
-
 Credits to Eric S. Raymond for producing valuable input to this work, in form of his AIVDM/AIVDO protocol decoding post [[http://gpsd.berlios.de/AIVDM.html]].
 
 ## Releases
 1.00 Initial release - fully working.
-
-## Download compiled binaries
-[[https://github.com/tbsalling/aismessages/archives/master]]
+1.08 Bug fix release
 
 ## Known bugs
+None.
 
 ## Remaining work
 - Javadoc
 - JSON outputter
+- Commercial license validator
 
 ## Keywords
 NMEA 0183, ITU 1371, ITU 1371.1, AIS, VDM, AIVDM, VDO, AIVDO, IMO.
