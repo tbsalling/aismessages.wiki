@@ -38,11 +38,14 @@ This can be called online from your own applications to convert encoded AIS mess
 ## Features
 AISmessages
 
-- supports all 26 standard AIS message types
+- supports all 27 standard AIS message types
 - has no jar-dependencies beyond the JVM
 - is 100% pure Java
 - minimal coding to be in AIS business
-- high performant (1700+ msgs pr. sec on just a MacBook)
+- is light-weight - no superfluous classes
+- high performant
+-- fully decodes 50000+ position reports per second on a 2.6 GHz Intel Core i7 MacBook
+-- decodes single field of 125000+ position reports per second on a 2.6 GHz Intel Core i7 MacBook
 
 ## Sample usage code
 AISmessages comes with three different classes to receive NMEA encapsulated AIS messages; one of them - the NMEAMessageSocketClient - demonstrates the simplicity by connecting to a TCP/IP socket and starting to receive and decode AIS messages:
