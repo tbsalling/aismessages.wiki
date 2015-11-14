@@ -82,16 +82,14 @@ Credits to Eric S. Raymond for producing valuable input to this work, in form of
 ## Known bugs
 None.
 
-## Remaining work
-- Javadoc
-- JSON outputter
-- Commercial license validator
+## Related work
+- AISutils - [[https://github.com/tbsalling/aisutils]]
 
 ## Keywords
 NMEA 0183, ITU 1371, ITU 1371.1, AIS, VDM, AIVDM, VDO, AIVDO, IMO.
 
 ## Other relevant sites
-- AIVDM/AIVDO protocol decoding post - [[http://gpsd.berlios.de/AIVDM.html]]
+- AIVDM/AIVDO protocol decoding post - [[http://catb.org/gpsd/AIVDM.html]]
 - GNU AIS - [[http://gnuais.sourceforge.net/]]
 - Arundale AIS - [[http://web.arundale.co.uk/docs/ais/ais_decoder.html]]
 - AIS Decoding - [[http://rl.se/ais_eng]]
